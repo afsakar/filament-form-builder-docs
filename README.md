@@ -6,7 +6,7 @@
 [![Livewire](https://img.shields.io/badge/Livewire-3.x-pink)](https://livewire.laravel.com)
 
 <div style="text-align: center;">
-<img src="assets/cover.png" alt="Filament Form Builder Logo" />
+<img src="https://raw.githubusercontent.com/afsakar/filament-form-builder-docs/refs/heads/main/assets/cover.png" alt="Filament Form Builder Logo" />
 </div>
 
 A powerful, flexible form builder package for FilamentPHP that enables you to create, manage, and process dynamic forms with advanced features including custom field types, email templates, bulk sending capabilities, and comprehensive submission tracking.
@@ -299,7 +299,7 @@ Customize field type icons:
    - **Email Template**: Optional template for submission notifications
 
 <div style="text-align: center;">
-    <img src="assets/sc-1.png" alt="Form Builder Screenshot"/>
+    <img src="https://raw.githubusercontent.com/afsakar/filament-form-builder-docs/refs/heads/main/assets/sc-1.png" alt="Form Builder Screenshot"/>
 </div>
 
 ### Adding Sections and Fields
@@ -340,9 +340,9 @@ View and manage form submissions:
 4. Export submission data
 
 <div style="text-align: center;">
-    <img src="assets/sc-2.png" alt="Form Submissions Screenshot" style="width: 99.5%"/>
-    <img src="assets/sc-6.png" alt="Form Submissions Screenshot 2" style="width: 49.5%"/>
-    <img src="assets/sc-8.png" alt="Form Submissions Screenshot 3" style="width: 49.5%"/>
+    <img src="https://raw.githubusercontent.com/afsakar/filament-form-builder-docs/refs/heads/main/assets/sc-2.png" alt="Form Submissions Screenshot" style="width: 99.5%"/>
+    <img src="https://raw.githubusercontent.com/afsakar/filament-form-builder-docs/refs/heads/main/assets/sc-6.png" alt="Form Submissions Screenshot 2" style="width: 49.5%"/>
+    <img src="https://raw.githubusercontent.com/afsakar/filament-form-builder-docs/refs/heads/main/assets/sc-8.png" alt="Form Submissions Screenshot 3" style="width: 49.5%"/>
 </div>
 
 ### Email Templates
@@ -360,8 +360,8 @@ Create reusable email templates with a visual block builder:
    - And more...
 
 <div style="text-align: center;">
-    <img src="assets/sc-3.png" alt="Email Template Builder Screenshot" style="width: 49.5%"/>
-    <img src="assets/sc-7.png" alt="Email Template Builder Screenshot 2" style="width: 49.5%"/>
+    <img src="https://raw.githubusercontent.com/afsakar/filament-form-builder-docs/refs/heads/main/assets/sc-3.png" alt="Email Template Builder Screenshot" style="width: 49.5%"/>
+    <img src="https://raw.githubusercontent.com/afsakar/filament-form-builder-docs/refs/heads/main/assets/sc-7.png" alt="Email Template Builder Screenshot 2" style="width: 49.5%"/>
 </div>
 
 ### Bulk Email Sending (Form Sends)
@@ -378,8 +378,8 @@ Send templated emails to multiple recipients:
 The system automatically chunks large recipient lists for optimal performance.
 
 <div style="text-align: center;">
-    <img src="assets/sc-4.png" alt="Form Sends Screenshot" style="width: 49.5%"/>
-    <img src="assets/sc-9.png" alt="Create Form Send Screenshot" style="width: 49.5%"/>
+    <img src="https://raw.githubusercontent.com/afsakar/filament-form-builder-docs/refs/heads/main/assets/sc-4.png" alt="Form Sends Screenshot" style="width: 49.5%"/>
+    <img src="https://raw.githubusercontent.com/afsakar/filament-form-builder-docs/refs/heads/main/assets/sc-9.png" alt="Create Form Send Screenshot" style="width: 49.5%"/>
 </div>
 
 #### CSV Email Import
@@ -973,8 +973,8 @@ The package includes comprehensive analytics widgets for tracking form submissio
 ### Available Widgets
 
 <div style="text-align: center;">
-    <img src="assets/sc-2.png" alt="Widgets Overview Screenshot" style="width: 49.5%;"/>
-    <img src="assets/sc-4.png" alt="Widgets Overview Screenshot 2" style="width: 49.5%;"/>
+    <img src="https://raw.githubusercontent.com/afsakar/filament-form-builder-docs/refs/heads/main/assets/sc-2.png" alt="Widgets Overview Screenshot" style="width: 49.5%;"/>
+    <img src="https://raw.githubusercontent.com/afsakar/filament-form-builder-docs/refs/heads/main/assets/sc-4.png" alt="Widgets Overview Screenshot 2" style="width: 49.5%;"/>
 </div>
 
 #### 1. FormSubmissionStatsWidget
@@ -1097,24 +1097,9 @@ class CustomSubmissionStats extends FormSubmissionStatsWidget
 - Increase `FORM_BUILDER_EMAIL_CHUNK_DELAY`
 - Use a dedicated queue for form emails
 
-## Contributing
-
-Contributions are welcome! Please follow these guidelines:
-
-1. Fork the repository
-2. Create a feature branch
-3. Write tests for new features
-4. Ensure all tests pass
-5. Follow PSR-12 coding standards
-6. Submit a pull request
-
 ## Security
 
 If you discover any security-related issues, please email afsakarr@gmail.com instead of using the issue tracker.
-
-## License
-
-The MIT License (MIT). Please see [License File](LICENSE.md) for more information.
 
 ## Credits
 
@@ -1123,6 +1108,4 @@ The MIT License (MIT). Please see [License File](LICENSE.md) for more informatio
 
 ## Support
 
-- [Documentation](https://github.com/afsakar/filament-form-builder)
-- [Issue Tracker](https://github.com/afsakar/filament-form-builder/issues)
-- [Discussions](https://github.com/afsakar/filament-form-builder/discussions)
+If you have a question, bug or feature request, please e-mail me at [afsakarr@gmail.com](mailto:afsakarr@gmail.com) Love to hear from you!
