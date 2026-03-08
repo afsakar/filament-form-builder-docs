@@ -311,7 +311,48 @@ Customize field type icons:
    - Set validation rules
    - Customize appearance
 
-### Rendering a Form (Site Forms)
+### Conditional Visibility
+
+You can make any field conditionally visible based on other field values.
+
+In the field edit modal:
+
+1. Open the **Conditions** tab
+2. Enable **Conditional Visibility**
+3. Choose match logic:
+   - **All rules must match** (`all`)
+   - **At least one rule must match** (`any`)
+4. Add one or more rules (`field`, `operator`, `value`)
+
+Supported operators:
+
+- `equals`, `not_equals`
+- `contains`, `not_contains`
+- `in`, `not_in` (comma-separated values)
+- `is_empty`, `is_not_empty`
+- `greater_than`, `greater_or_equal`, `less_than`, `less_or_equal`
+
+Notes:
+
+- Existing forms are fully backward-compatible. If a field has no condition, behavior is unchanged.
+- Hidden conditional fields are not dehydrated and are not validated as required until visible.
+
+Programmatic example (`form_fields.configuration`):
+
+```json
+{
+  "visibility_condition": {
+    "enabled": true,
+    "logic": "all",
+    "rules": [
+      { "field": "account_type", "operator": "equals", "value": "business" },
+      { "field": "employee_count", "operator": "greater_than", "value": "10" }
+    ]
+  }
+}
+```
+
+### Rendering a Form
 
 For site-facing forms, use the Livewire component in your Blade template:
 
